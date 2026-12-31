@@ -1,22 +1,28 @@
 <h1 align="center">퇴근을 찍었더니 출근음이 아홉 번 났다.</h1>
 
 <p align="center">
-  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.0/README-Title.gif" width="768" alt="夜名錄 야명록 서울편 · 비 내리는 여의도와 방울의 무녀"></a><br>
-  <strong>夜名錄 야명록 · 서울편</strong>　한국어 도트 액션 RPG　·　혼자 또는 온라인 2인 협동
+  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Title.gif" width="768" alt="夜名錄 야명록 서울편 · 비 내리는 여의도와 방울의 무녀"></a><br>
+  <strong>夜名錄 야명록 · 서울편</strong>　한국어 도트 액션 RPG<br>혼자 또는 온라인 2인 협동
 </p>
 
 <p align="center">
-  <strong>게임 받기</strong>　<a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Windows-x64.zip"><strong>Windows x64</strong></a>　·　<a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Apple-Silicon.zip"><strong>Mac M 시리즈</strong></a>　·　<a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Intel.zip"><strong>Mac Intel</strong></a>
+  <strong>게임 받기</strong><br>
+  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Windows-x64.zip"><strong>Windows x64</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Apple-Silicon.zip"><strong>Mac M 시리즈</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Intel.zip"><strong>Mac Intel</strong></a>
 </p>
 
 ## 오후 여섯 시, 여의도
 
-우리가 만든 출입 시스템이 가동된 첫날. 사무실엔 나 혼자 남았다. 퇴근하려고 사원증을 딱 한 번 댔다. 화면에 뜬 건 **출근 승인 09명**. 그때, 7년 전 이 건물에서 실종된 한결에게서 문자가 왔다.
+우리가 만든 출입 시스템이 가동된 첫날.<br>
+텅 빈 사무실에서 마지막으로 사원증을 찍었다.<br>
+단말기에 뜬 건 **출근 승인 09명**.
+
+그때, 7년 전 이 건물에서 실종된 한결에게서 문자가 왔다.
 
 > **한결**　오후 6:00<br>
-> 내 도시락 좀 찾아 줘. 아직 못 나간 사람이 있어.
+> 내 도시락 좀 찾아 줘.<br>
+> 아직 못 나간 사람이 있어.
 
-책상 서랍에서 은박지 접히는 소리가 난다.<br>
+책상 서랍에서 은박지 접히는 소리가 났다.<br>
 뚜껑을 열자 **여덟 사람의 손**이 일제히 물러났다.
 
 ## 첫 사건 〈수저는 열 벌〉
@@ -47,7 +53,7 @@
 </details>
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.0/README-Play.gif" width="768" alt="실제 플레이 · 홍련의 무녀가 마지막 단서를 조사하고 경비원을 부른 뒤 홍련검으로 객귀와 싸운다"><br>
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Play.gif" width="768" alt="실제 플레이 · 홍련의 무녀가 마지막 단서를 조사하고 경비원을 부른 뒤 홍련검으로 객귀와 싸운다"><br>
   <sub>실제 플레이 발췌 · 홍련의 무녀가 경비원을 부른 밤</sub>
 </p>
 
@@ -57,7 +63,7 @@
 
 CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 옆자리 동료의 칼자루가 건너편 동료의 붓대에 툭 닿는다. 이 회사에서 서로의 무복이 보이는 사람은 일곱뿐이다.
 
-![공개판의 여섯 퇴마사 · 사복과 무복을 오가는 방울, 흑화, 홍련, 바람, 결계, 백호](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.0/README-Roster.gif)
+![공개판의 여섯 퇴마사 · 사복과 무복을 오가는 방울, 흑화, 홍련, 바람, 결계, 백호](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Roster.gif)
 
 **누구의 눈으로 볼까요?** 공개판에서는 여섯 퇴마사 중 한 명을 고릅니다. 홍련은 뜯긴 안감에 실을 놓아 무늬를 되살리고, 백호는 필름을 겹쳐 사라진 장면을 찾습니다. 사원증에 적은 닉네임으로 동료들이 당신을 부릅니다.
 
@@ -74,12 +80,12 @@ CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 �
 **현장은 직접 조사하고, 전투만 한 판씩 맡길 수 있습니다.** 전투에서 **A**를 누르면 자동으로 싸웁니다. 직접 움직이거나 술법을 쓰면 곧바로 조작이 돌아옵니다. 승패가 나면 멈추고 다음 선택을 기다립니다.
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.0/README-Seal.gif" width="640" alt="F2 봉인 화면 미리보기 · 코드 에디터, 콘솔, 스프레드시트">
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Seal.gif" width="640" alt="F2 봉인 화면 미리보기 · 코드 에디터, 콘솔, 스프레드시트">
 </p>
 
 **설정 → 봉인 화면**에서 책 표지, 코드 에디터, 콘솔, 스프레드시트 중 하나를 고르세요. **F2**를 누르면 소리가 멎고 게임 화면이 잠깁니다. 업무 화면은 가상 문서입니다. 실제 파일을 열거나 명령을 실행하지 않습니다.
 
-## 오늘 밤 첫 출근 · v0.22.0
+## 오늘 밤 첫 출근 · v0.22.1
 
 **처음이라면** 위에서 기종에 맞는 ZIP 하나를 받아 전부 풀어 주세요. Mac은 **夜名錄.app**, Windows는 폴더 안의 **夜名錄.exe**를 실행합니다. 표지에서 **소리 켬 → 서막 열기**를 누르고 출입 단말기 소리를 세어 보세요.
 
