@@ -1,13 +1,14 @@
 <h1 align="center">퇴근을 찍었더니 출근음이 아홉 번 났다.</h1>
 
 <p align="center">
-  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Title.gif" width="768" alt="夜名錄 야명록 서울편 · 비 내리는 여의도와 방울의 무녀"></a><br>
+  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Title.gif" width="768" alt="夜名錄 야명록 서울편 · 비 내리는 여의도와 흑월의 무녀"></a><br>
   <strong>夜名錄 야명록 · 서울편</strong>　한국어 도트 액션 RPG<br>혼자 또는 온라인 2인 협동
 </p>
 
 <p align="center">
   <strong>게임 받기</strong><br>
-  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Windows-x64.zip"><strong>Windows x64</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Apple-Silicon.zip"><strong>Mac M 시리즈</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Intel.zip"><strong>Mac Intel</strong></a>
+  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Windows-x64.zip"><strong>Windows x64</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Apple-Silicon.zip"><strong>Mac M 시리즈</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Intel.zip"><strong>Mac Intel</strong></a><br>
+  <a href="#다른-pc에서-이어하기">다른 PC에서 이어하기</a>　·　<a href="#잠깐-자리를-비울-때">자동 전투와 봉인</a>
 </p>
 
 ## 오후 여섯 시, 여의도
@@ -53,7 +54,7 @@
 </details>
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Play.gif" width="768" alt="실제 플레이 · 홍련의 무녀가 마지막 단서를 조사하고 경비원을 부른 뒤 홍련검으로 객귀와 싸운다"><br>
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Play.gif" width="768" alt="실제 플레이 · 홍련의 무녀가 마지막 단서를 조사하고 경비원을 부른 뒤 홍련검으로 객귀와 싸운다"><br>
   <sub>실제 플레이 발췌 · 홍련의 무녀가 경비원을 부른 밤</sub>
 </p>
 
@@ -63,29 +64,73 @@
 
 CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 옆자리 동료의 칼자루가 건너편 동료의 붓대에 툭 닿는다. 이 회사에서 서로의 무복이 보이는 사람은 일곱뿐이다.
 
-![공개판의 여섯 퇴마사 · 사복과 무복을 오가는 방울, 흑화, 홍련, 바람, 결계, 백호](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Roster.gif)
+![일곱 퇴마사의 사복과 무복 · 흑월, 방울, 흑화, 홍련, 바람, 결계, 백호](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Roster.gif)
 
-**누구의 눈으로 볼까요?** 공개판에서는 여섯 퇴마사 중 한 명을 고릅니다. 홍련은 뜯긴 안감에 실을 놓아 무늬를 되살리고, 백호는 필름을 겹쳐 사라진 장면을 찾습니다. 사원증에 적은 닉네임으로 동료들이 당신을 부릅니다.
+**오늘 밤, 누구의 눈으로 볼까요?** 처음부터 흑월의 무녀를 포함한 일곱 명 중 한 명을 고를 수 있습니다. 흑월은 통화 녹음에서 빗소리를 걷어 내고, 홍련은 뜯긴 안감에 실을 놓고, 백호는 필름을 겹쳐 사라진 장면을 찾습니다. 사원증에 닉네임을 적으면 이야기 속 동료들이 그 이름을 부릅니다.
 
-**무구는 마음대로 바꾸세요.** 검으로 파고들어 세 번째 칼질로 등 뒤까지 베거나, 붓으로 멀리서 부적을 날려 보세요. 일곱 무구마다 공격과 비기가 다릅니다.
+**다른 쪽을 당겼다면 어떻게 됐을까요?** 흑월로 경비원을 구한 기록은 1번 슬롯에 두고, 2번에서는 홍련으로 취소 전표를 뽑아 보세요. 3번은 동료와 함께 시작해도 좋습니다. 레벨, 장비, 도감과 선택은 슬롯마다 따로 남습니다.
 
-**퇴마가 끝나면 가방을 열어 보세요.** 귀신이 떨어뜨린 무구를 강화하고, 모은 돈으로 내일 입을 사복을 골라 보세요. 아주 드물게 상점에서 살 수 없는 명품도 나옵니다. 귀신 도감을 채우면 주인이 남긴 유품과 후일담이 열립니다.
+**무구는 자유롭게 바꾸세요.** 검으로 파고들어 세 번째 칼질로 등 뒤까지 베거나, 붓으로 멀리서 부적을 날려 보세요. 일곱 무구마다 공격과 비기가 다릅니다.
+
+**퇴마가 끝나면** 무구를 강화하고 내일 입을 사복을 고르세요. 상점에 없는 명품도 아주 드물게 전리품으로 나옵니다. 귀신 도감을 채우면 주인이 남긴 유품과 후일담이 열립니다.
+
+<details>
+<summary><strong>일반 펫과 오오라 · 가격과 획득 방법</strong></summary>
+
+**I → 펫** 또는 **I → 오오라**에서 일반 펫 5종과 오오라 5종을 게임에서 번 돈으로 구매하세요. 현금 결제는 없습니다. 같은 저장 슬롯에서 종류별로 한 번만 사면 퇴마사를 바꿔도 무료로 다시 장착할 수 있습니다.
+
+| 일반 펫 | 가격 | 오오라 | 가격 |
+| --- | ---: | --- | ---: |
+| 도깨비불 | 3,500원 | 월광 | 4,900원 |
+| 아기여우 | 8,900원 | 홍련 | 9,900원 |
+| 꽃잎 | 5,900원 | 설화 | 14,900원 |
+| 나비떼 | 12,000원 | 청룡 | 19,900원 |
+| 별무리 | 15,900원 | 금환 | 29,900원 |
+
+업데이트 전에 장착하고 있던 펫과 오오라는 해당 슬롯에 보유한 것으로 남습니다. **전리품 펫 8종**은 귀신을 퇴마해야 얻을 수 있습니다. 청룡 오오라는 상점에서 사지만 청룡 펫은 물귀신이 떨어뜨립니다. **L → 전리품 도감**에서 획득처와 확률을 확인하세요.
+
+</details>
 
 **퇴근 1분 전, 긴급 수정 요청을 받았다면** 전투 중 R을 누르세요. 오늘의 울분을 부적에 적어 객귀에게 날릴 수 있습니다. 적은 내용은 저장되지 않고, 함께 싸우는 동료에게도 보이지 않습니다.
 
 **같이 야근할 동료가 있다면** 각자 PC에서 **협동**을 열고 8자리 방 코드를 나누세요. 한 명이 출입 기록을 살피는 동안 다른 한 명은 내선 전화를 받을 수 있습니다. 전투에선 체력을 공유합니다. 서로 다른 술법을 0.85초 안에 맞히면 **합동굿**이 터집니다.
+
+## 다른 PC에서 이어하기
+
+**로그인 없이도 세 슬롯을 모두 쓸 수 있습니다.** 이전 기록은 이 기기의 1번 슬롯에 남습니다. 표지에서 **저장 슬롯 · 계정**을 여세요. 혼자 조사할 때는 **설정**에서도 열 수 있습니다. 협동 중이라면 먼저 방에서 나오세요.
+
+1. **기록이 있는 PC에서** 처음 한 번만 **클라우드 로그인 → 계정 만들기**를 누르세요. 가입할 때 게임이 이 PC의 세 슬롯에 담긴 기록을 암호화해 계정에 자동으로 복사합니다. 기기 원본은 그대로 남습니다.
+2. **기기를 바꾸기 전** 자동 저장이 끝나고 **동기화 완료**가 표시되는지 확인하세요. 필요하면 **동기화**를 직접 누르세요.
+3. **다른 Mac이나 Windows PC에서** 같은 계정으로 로그인하고 원하는 슬롯의 **이어하기**를 누르세요.
+
+앱을 다시 열면 이 기기의 기록이 먼저 보입니다. 계정에 저장한 기록은 다시 로그인하면 나타납니다. **전투 중에 앱을 종료하면** 다음에 이어할 때 현장 조사 화면에서 시작합니다. 진행 중이던 전투는 저장되지 않습니다.
+
+<details>
+<summary><strong>슬롯 화면과 계정 사용법</strong></summary>
+
+<p align="center">
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Slots.png" width="640" alt="저장 슬롯과 계정 · 1번 흑월, 2번 홍련, 3번 빈 슬롯과 클라우드 로그인 버튼">
+</p>
+
+- **계정 만들기**　아이디는 영문, 숫자, 밑줄(`_`)로 4–24자, 비밀번호는 10–72자입니다. 가입에 이메일은 필요 없습니다. 비밀번호는 복구할 수 없으니 다른 곳에서 쓰지 않는 비밀번호를 정하세요.
+- **기기 기록 가져오기**　계정에 빈 슬롯이 있으면 이 PC에서 플레이하던 기록을 복사할 수 있습니다. 로그아웃하면 원래 이 PC에서 쓰던 슬롯으로 돌아갑니다.
+- **기록 충돌 해결**　두 PC에서 같은 슬롯을 따로 진행했다면 남길 쪽을 고르세요. 양쪽 기록이 모두 있고 빈 슬롯이 남아 있으면 **둘 다 보관**할 수 있습니다.
+- **슬롯 삭제**　삭제한 기록은 되돌릴 수 없습니다. 계정에서 삭제한 뒤 동기화하면 다른 기기에서도 해당 기록이 사라집니다.
+- **F2 봉인 비밀번호**　이 PC의 게임 창을 잠글 때만 사용합니다. 계정 비밀번호와 별도로 정하세요.
+
+</details>
 
 ## 잠깐 자리를 비울 때
 
 **현장은 직접 조사하고, 전투만 한 판씩 맡길 수 있습니다.** 전투에서 **A**를 누르면 자동으로 싸웁니다. 직접 움직이거나 술법을 쓰면 곧바로 조작이 돌아옵니다. 승패가 나면 멈추고 다음 선택을 기다립니다.
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.22.1/README-Seal.gif" width="640" alt="F2 봉인 화면 미리보기 · 코드 에디터, 콘솔, 스프레드시트">
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Seal.gif" width="640" alt="F2 봉인 화면 미리보기 · 코드 에디터, 콘솔, 스프레드시트">
 </p>
 
 **설정 → 봉인 화면**에서 책 표지, 코드 에디터, 콘솔, 스프레드시트 중 하나를 고르세요. **F2**를 누르면 소리가 멎고 게임 화면이 잠깁니다. 업무 화면은 가상 문서입니다. 실제 파일을 열거나 명령을 실행하지 않습니다.
 
-## 오늘 밤 첫 출근 · v0.22.1
+## 오늘 밤 첫 출근 · v0.23.0
 
 **처음이라면** 위에서 기종에 맞는 ZIP 하나를 받아 전부 풀어 주세요. Mac은 **夜名錄.app**, Windows는 폴더 안의 **夜名錄.exe**를 실행합니다. 표지에서 **소리 켬 → 서막 열기**를 누르고 출입 단말기 소리를 세어 보세요.
 
@@ -109,9 +154,9 @@ CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 �
 <summary><strong>실행, 봉인 비밀번호, 협동 연결 안내</strong></summary>
 
 - 개발 중인 시험판입니다. Mac 빌드는 임시 서명 상태이며 Apple 공증과 Windows 게시자 서명은 없습니다. 기기 보안 설정에 따라 실행이 제한될 수 있습니다. Windows는 실행 파일과 주변 폴더를 함께 보관하세요.
-- GitHub의 Source code에는 게임이 없습니다. 업데이트용 `Yamyeongrok-Game.ymr`은 앱이 직접 받아 서명을 확인합니다. 같은 PC의 같은 사용자 계정에서 기존 기록을 이어갑니다.
+- GitHub의 Source code에는 게임이 없습니다. 업데이트용 `Yamyeongrok-Game.ymr`은 앱이 직접 받아 서명을 확인합니다. 업데이트 후에도 기존 기록은 그대로 남습니다.
 - 첫 봉인 때 비밀번호를 정하세요. 화면을 클릭하거나 Enter를 눌러 해제합니다. 분실 복구 기능은 없습니다. 봉인은 게임 창에만 적용됩니다. 혼자 하는 수동 전투는 봉인 중 멈추며 자동 전투와 협동 전투는 계속됩니다.
-- 혼자 할 때는 인터넷 없이도 플레이할 수 있습니다. 협동은 두 사람 모두 같은 버전으로 접속하세요. 단서를 공유하고 먼저 출전한 동료의 선택으로 함께 싸웁니다. 닉네임, 게임 상태와 채팅이 상대에게 전달되고 네트워크 주소가 보일 수 있습니다. 방 코드는 함께할 동료에게만 알려 주세요.
+- 이 PC에 저장한 기록은 인터넷 없이도 플레이할 수 있습니다. 클라우드 동기화와 협동에는 인터넷 연결이 필요합니다. 협동은 두 사람 모두 같은 버전으로 접속하세요. 단서를 공유하고 먼저 출전한 동료의 선택으로 함께 싸웁니다. 닉네임, 게임 상태와 채팅이 상대에게 전달되고 네트워크 주소가 보일 수 있습니다. 방 코드는 함께할 동료에게만 알려 주세요.
 - 귀신과 섬광이 등장합니다. 설정에서 **전투 효과와 화면 흔들림**을 끌 수 있습니다.
 
 </details>
