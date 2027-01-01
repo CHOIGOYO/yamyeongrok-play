@@ -3,14 +3,14 @@
 <p align="center">
   <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.25.0/README-Title.gif" width="768" alt="비 내리는 여의도, 달빛 아래 월영낫을 든 흑월의 무녀와 야명록의 서막"></a><br>
   <strong>夜名錄 야명록 · 서울편</strong>　한국어 도트 액션 RPG<br>
-  혼자 또는 온라인 2인 협동　·　아홉 사건과 세 가지 결말
+  혼자 또는 온라인 2인 협동 · 사건 9개 · 결말 3개
 </p>
 
 <p align="center">
   <strong>무료 다운로드　·　v0.25.0 시험판</strong><br>
-  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Windows-x64.zip"><strong>Windows x64</strong></a>　·　<a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Apple-Silicon.zip"><strong>Mac M 시리즈</strong></a>　·　<a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Intel.zip"><strong>Mac Intel</strong></a><br>
-  <sub>이미 설치했다면 혼자 조사할 때 설정 → 업데이트 확인 → 업데이트 후 재시작</sub><br>
-  <a href="#첫-출근-안내">처음 실행하기</a>　·　<a href="#다른-pc에서-이어하기">저장과 계정</a>　·　<a href="#잠깐-자리를-비울-때">자동 전투와 봉인</a>
+  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Windows-x64.zip"><strong>Windows x64</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Apple-Silicon.zip"><strong>Mac M&nbsp;시리즈</strong></a> · <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest/download/Yamyeongrok-Mac-Intel.zip"><strong>Mac&nbsp;Intel</strong></a><br>
+  <sub>기존 이용자는 설정 → 업데이트 확인 → 업데이트 후 재시작</sub><br>
+  <a href="#첫-출근-안내">설치 안내</a> · <a href="#다른-pc에서-이어하기">저장과 계정</a> · <a href="#잠깐-자리를-비울-때">자동 전투와 봉인</a>
 </p>
 
 ## 오후 여섯 시, 여의도
