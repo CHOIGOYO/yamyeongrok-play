@@ -1,7 +1,7 @@
 <h1 align="center">퇴근을 찍었더니 출근음이 아홉 번 났다.</h1>
 
 <p align="center">
-  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Title.gif" width="768" alt="夜名錄 야명록 서울편 · 비 내리는 여의도와 흑월의 무녀"></a><br>
+  <a href="https://github.com/CHOIGOYO/yamyeongrok-play/releases/latest"><img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Title.gif" width="768" alt="夜名錄 야명록 서울편 · 비 내리는 여의도와 흑월의 무녀"></a><br>
   <strong>夜名錄 야명록 · 서울편</strong>　한국어 도트 액션 RPG<br>혼자 또는 온라인 2인 협동
 </p>
 
@@ -26,45 +26,63 @@
 책상 서랍에서 은박지 접히는 소리가 났다.<br>
 뚜껑을 열자 **여덟 사람의 손**이 일제히 물러났다.
 
-## 첫 사건 〈수저는 열 벌〉
+## 제1화 〈한 사람 몫의 야식〉
+
+> 딱. 딱. 딱.<br>
+> 젓가락 소리가 빈 책상을 하나씩 건너 내 서랍 앞에서 멎었다.
+
+<p align="center">
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Story.png" width="768" alt="소설을 펼치면 왼쪽에 비 내리는 사무실과 도시락 삽화가, 오른쪽에 방금 조사한 장면이 나타난다.">
+</p>
+
+**같은 도시락을 열어도, 처음 눈에 들어오는 건 다릅니다.** 흑월은 한결이 남긴 콩자반 한 알을 집어 듭니다. 홍련은 옆에 놓인 목장갑의 터질 듯한 바느질을 살핍니다. 방울은 둘만 아는 신호로 뚜껑을 두 번 두드립니다.
+
+**도시락, 출입 기록, 경비 일지, 내선 전화**에 가까이 다가가 보세요. 네 물건을 도트 그림으로 확대해 보고, 일곱 퇴마사의 서로 다른 반응 28가지를 만날 수 있습니다. `H`로 단서첩을 열어 **이 장면 읽기**를 누르면 조사하던 순간이 한 편의 소설로 이어집니다.
+
+<details>
+<summary><strong>흑월의 현장 기록과 음성 분리 퍼즐 미리 보기</strong></summary>
+
+![도시락을 확대해 식권과 뜯지 않은 젓가락을 살피는 흑월의 무녀](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Lunch.png)
+
+누구의 목소리가 부재중 전화에 남았을까요? **흑월의 무녀**를 골라 네 단서를 모은 뒤 **사건 추리 → 뒷면 조사**로 들어가세요. 빗물, 냉각팬, 통화음과 자판 소리를 하나씩 골라 여덟 구간의 잔음을 0으로 맞춥니다. 소리를 꺼도 화면만 보고 풀 수 있습니다.
+
+![흑월의 무녀가 부재중 전화의 잡음을 걷어 내는 음성 분리 화면](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Voice.png)
+
+</details>
+
+**소설은 `N`으로 펼치세요.** 장면마다 삽화와 본문을 나란히 배치했습니다. 문단 사이에 여백을 두고, **글자 크게**를 눌러도 읽던 대목을 따라갈 수 있게 했습니다. 자리를 비울 땐 **책갈피**를 꽂아 두세요.
+
+## 수저는 열 벌
 
 식권은 한 장. 출근한 사람은 아홉. 그런데 백반집에서는 왜 수저를 열 벌씩 보냈을까?
 
-경비실 유리창에 금이 간다. 금 한쪽 끝에는 경비 아저씨가, 다른 쪽에는 글자가 지워지고 있는 전표가 매달려 있다. 한쪽을 당기면 반대쪽이 가라앉는다.
-
-**어느 쪽을 먼저 당길까?** 아래에서 한 가지를 펼쳐 보세요.
+경비실 유리 너머로 경비원과 취소 전표가 보입니다. **어느 쪽을 먼저 당길까요?** 선택지를 펼치면 그날 밤의 전투 목표를 볼 수 있습니다.
 
 <details>
 <summary><strong>경비원을 부른다</strong></summary>
 
-점심마다 택배를 찾으러 갔다. 지난겨울엔 같이 차에 쌓인 눈도 쓸었다.<br>
-막상 부르려니, 나는 이분이 무슨 성을 쓰는지도 모른다.
-
-**전투 목표**　빈 의자들이 몰려온다. 경비원이 차린 밥상을 지키고, 길을 잃은 넋을 문밖으로 이끌어야 한다.
+**전투 목표**　경비원이 차린 밥상을 지키고, 태식의 넋을 문밖으로 이끄세요.
 
 </details>
 <details>
 <summary><strong>취소 전표를 뽑는다</strong></summary>
 
-젖은 종이 끝의 철심이 벌어졌다. 안쪽에 작은 입 여덟 개가 다닥다닥 붙어 있다.<br>
-“취소.” 한 입이 말할 때마다 전표 한 장이 백지로 변한다.
-
-**전투 목표**　도망치는 가짜 출입증을 부수고, 마지막 글자가 지워지기 전에 취소 전표를 회수해야 한다.
+**전투 목표**　도망치는 가짜 출입증을 부수고 취소 전표를 회수하세요.
 
 </details>
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Play.gif" width="768" alt="실제 플레이 · 홍련의 무녀가 마지막 단서를 조사하고 경비원을 부른 뒤 홍련검으로 객귀와 싸운다"><br>
-  <sub>실제 플레이 발췌 · 홍련의 무녀가 경비원을 부른 밤</sub>
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Play.gif" width="768" alt="홍련의 무녀가 경비원을 부른 뒤 홍련검으로 객귀와 싸운다"><br>
+  <sub>홍련의 무녀가 경비원을 부른 밤</sub>
 </p>
 
-첫 사건에서 **물증 네 개**를 찾고 **사건 추리 → 뒷면 조사**로 들어가면 이 갈림길을 만납니다. 오늘 밤 구한 사람이나 챙긴 기록이 다음 사건에 다시 등장합니다. 아홉 사건을 마치면 한 달 뒤, 당신의 선택이 남긴 이야기가 열립니다.
+두 갈래는 **뒷면 조사**에서 열립니다. **바로 퇴마**를 고르면 이 과정을 건너뜁니다. 전투가 끝나면 **마지막 장면**을 열어 선택에 따라 달라진 후일담을 읽어 보세요. 오늘 밤 구한 사람이나 챙긴 기록이 다음 사건에 다시 등장합니다.
 
 ## “너도 저 사람 무복 보여?”
 
 CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 옆자리 동료의 칼자루가 건너편 동료의 붓대에 툭 닿는다. 이 회사에서 서로의 무복이 보이는 사람은 일곱뿐이다.
 
-![일곱 퇴마사의 사복과 무복 · 흑월, 방울, 흑화, 홍련, 바람, 결계, 백호](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Roster.gif)
+![일곱 퇴마사의 사복과 무복 · 흑월, 방울, 흑화, 홍련, 바람, 결계, 백호](https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Roster.gif)
 
 **오늘 밤, 누구의 눈으로 볼까요?** 처음부터 흑월의 무녀를 포함한 일곱 명 중 한 명을 고를 수 있습니다. 흑월은 통화 녹음에서 빗소리를 걷어 내고, 홍련은 뜯긴 안감에 실을 놓고, 백호는 필름을 겹쳐 사라진 장면을 찾습니다. 사원증에 닉네임을 적으면 이야기 속 동료들이 그 이름을 부릅니다.
 
@@ -109,7 +127,7 @@ CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 �
 <summary><strong>슬롯 화면과 계정 사용법</strong></summary>
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Slots.png" width="640" alt="저장 슬롯과 계정 · 1번 흑월, 2번 홍련, 3번 빈 슬롯과 클라우드 로그인 버튼">
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Slots.png" width="640" alt="저장 슬롯과 계정 · 1번 흑월, 2번 홍련, 3번 빈 슬롯과 클라우드 로그인 버튼">
 </p>
 
 - **계정 만들기**　아이디는 영문, 숫자, 밑줄(`_`)로 4–24자, 비밀번호는 10–72자입니다. 가입에 이메일은 필요 없습니다. 비밀번호는 복구할 수 없으니 다른 곳에서 쓰지 않는 비밀번호를 정하세요.
@@ -125,12 +143,14 @@ CCTV에는 사원증을 목에 건 개발자들이 찍힌다. 고개를 들면 �
 **현장은 직접 조사하고, 전투만 한 판씩 맡길 수 있습니다.** 전투에서 **A**를 누르면 자동으로 싸웁니다. 직접 움직이거나 술법을 쓰면 곧바로 조작이 돌아옵니다. 승패가 나면 멈추고 다음 선택을 기다립니다.
 
 <p align="center">
-  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.23.0/README-Seal.gif" width="640" alt="F2 봉인 화면 미리보기 · 코드 에디터, 콘솔, 스프레드시트">
+  <img src="https://github.com/CHOIGOYO/yamyeongrok-play/releases/download/v0.24.0/README-Seal.gif" width="640" alt="F2 봉인 화면 미리보기 · 코드 에디터, 콘솔, 스프레드시트">
 </p>
 
 **설정 → 봉인 화면**에서 책 표지, 코드 에디터, 콘솔, 스프레드시트 중 하나를 고르세요. **F2**를 누르면 소리가 멎고 게임 화면이 잠깁니다. 업무 화면은 가상 문서입니다. 실제 파일을 열거나 명령을 실행하지 않습니다.
 
-## 오늘 밤 첫 출근 · v0.23.0
+## 오늘 밤 첫 출근 · v0.24.0
+
+**1화를 다시 플레이하려면** 시작 화면의 **저장 슬롯 · 계정**에서 빈 슬롯을 고르세요. 기존 기록은 원래 슬롯에 남습니다.
 
 **처음이라면** 위에서 기종에 맞는 ZIP 하나를 받아 전부 풀어 주세요. Mac은 **夜名錄.app**, Windows는 폴더 안의 **夜名錄.exe**를 실행합니다. 표지에서 **소리 켬 → 서막 열기**를 누르고 출입 단말기 소리를 세어 보세요.
 
